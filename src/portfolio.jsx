@@ -254,7 +254,7 @@ export default function Portfolio() {
             <button className="btn-outline" onClick={() => scrollTo("contact")}>Get In Touch</button>
           </div>
           <div className="hero-stats">
-            {[["1.5+","Years Exp"],["5+","Projects"]/* ,["12+","Clients"],["3","Open Source"] */].map(([num,label]) => (
+            {[["2+","Years Exp"],["5+","Projects"]/* ,["12+","Clients"],["3","Open Source"] */].map(([num,label]) => (
               <div key={label}>
                 <div className="stat-num">{num}</div>
                 <div className="stat-label">{label}</div>
